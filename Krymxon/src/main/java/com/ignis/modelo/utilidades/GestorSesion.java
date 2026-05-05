@@ -3,10 +3,7 @@ package com.ignis.modelo.utilidades;
 import com.ignis.modelo.entidades.Usuario;
 import com.ignis.modelo.enumeraciones.Rol;
 
-/**
- * Singleton que mantiene el estado de la sesion activa del usuario.
- * Solo puede haber una sesion abierta a la vez (aplicacion de escritorio).
- */
+
 public final class GestorSesion {
 
     private static Usuario usuarioActual = null;

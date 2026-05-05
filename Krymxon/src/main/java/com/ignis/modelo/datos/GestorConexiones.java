@@ -55,7 +55,7 @@ public class GestorConexiones {
         return crearConexion(rol);
     }
 
-    /
+    
     public static synchronized void liberarConexion(Rol rol, Connection con) {
         if (con == null) return;
         try {

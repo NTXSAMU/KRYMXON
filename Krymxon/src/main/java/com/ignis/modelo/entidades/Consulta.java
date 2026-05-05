@@ -6,13 +6,12 @@ import lombok.Setter;
 import java.time.LocalDateTime;
 import java.util.Objects;
 
-// Entidad que representa una consulta enviada por un cliente. Mapeada a la tabla 'Consultas'.
 @Getter
 @Setter
 public class Consulta {
 
     private int id;
-    private Integer idVehiculo;   // Nullable: consulta general sin vehiculo concreto
+    private Integer idVehiculo;   
     private String nombre;
     private String email;
     private String telefono;
@@ -20,7 +19,7 @@ public class Consulta {
     private LocalDateTime fechaConsulta;
     private boolean respondida;
 
-    private Vehiculo vehiculo;    // Solo si se hace JOIN
+    private Vehiculo vehiculo;    
 
     public Consulta() {
         this.respondida = false;

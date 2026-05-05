@@ -8,17 +8,7 @@ import javafx.util.Duration;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
-/**
- * Gestor de inactividad del usuario.
- *
- * Monitoriza eventos de raton y teclado sobre la escena activa.
- * Si el usuario no interactua durante {@link #TIMEOUT_MINUTOS} minutos,
- * cierra la sesion automaticamente y navega a la pantalla de login.
- *
- * Uso:
- *   GestorInactividad.getInstance().iniciar(scene, onTimeout);
- *   GestorInactividad.getInstance().detener();
- */
+
 public final class GestorInactividad {
 
     private static final Logger log = LoggerFactory.getLogger(GestorInactividad.class);
@@ -97,8 +87,7 @@ public final class GestorInactividad {
     /** Devuelve si el gestor esta activo. */
     public boolean isActivo() { return activo; }
 
-    // ── Logica interna ────────────────────────────────────────────────────────
-
+    // ── Logica interna
     private void tick() {
         if (!activo) return;
         segundosRestantes--;

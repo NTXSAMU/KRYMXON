@@ -2,14 +2,7 @@ package com.ignis.modelo.seguridad;
 
 import org.mindrot.jbcrypt.BCrypt;
 
-/**
- * Utilidad para generar y verificar hashes BCrypt de contrasenas.
- * Nunca almacena la contrasena en texto plano.
- *
- * Soporte de primer arranque: si el hash almacenado empieza por "PLAINTEXT:"
- * se compara directamente con el texto plano (para migraciones o primer setup).
- * En ese caso el servicio de autenticacion debe encargarse de actualizar el hash.
- */
+
 public final class HashContrasena {
 
     private static final int RONDAS = 12;
@@ -24,13 +17,7 @@ public final class HashContrasena {
         return BCrypt.hashpw(contrasenaPlana, BCrypt.gensalt(RONDAS));
     }
 
-    /**
-     * Verifica que una contrasena en texto plano coincida con su hash almacenado.
-     * Si el hash comienza con "PLAINTEXT:" se hace comparacion directa
-     * (util para primer arranque / migraciones).
-     *
-     * @return true si coincide; false en caso contrario
-     */
+   
     public static boolean verificar(String contrasenaPlana, String hashAlmacenado) {
         if (contrasenaPlana == null || hashAlmacenado == null) return false;
 

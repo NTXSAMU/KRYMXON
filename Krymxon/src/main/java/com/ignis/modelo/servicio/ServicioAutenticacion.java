@@ -11,12 +11,7 @@ import org.slf4j.LoggerFactory;
 
 import java.util.Optional;
 
-/**
- * Logica de autenticacion.
- * - Lectura con rol CLIENTE (minimos privilegios).
- * - Escritura (hash, intentos, bloqueo) con rol ADMIN (permisos completos).
- * - Solo ADMIN y EMPLEADO pueden acceder al panel de escritorio.
- */
+
 public class ServicioAutenticacion {
 
     private static final Logger log = LoggerFactory.getLogger(ServicioAutenticacion.class);
