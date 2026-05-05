@@ -179,7 +179,7 @@ public class ControladorUsuario implements Initializable {
             () -> servicio.eliminar(sel.getId()));
     }
 
-    // ── Formulario para crear nuevo empleado/admin ────────────────────────────
+    // ── Formulario para crear nuevo empleado/admin 
     private void mostrarFormularioNuevo() {
         Dialog<Usuario> dlg = new Dialog<>();
         dlg.setTitle("Nuevo miembro del equipo");
@@ -231,7 +231,7 @@ public class ControladorUsuario implements Initializable {
         });
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // ── Helpers 
     private Usuario seleccionado() {
         Usuario sel = tablaUsuarios.getSelectionModel().getSelectedItem();
         if (sel == null) GestorAlertas.aviso("Sin seleccion", "Selecciona un usuario de la lista.");

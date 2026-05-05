@@ -7,11 +7,8 @@ import java.io.IOException;
 import java.io.InputStream;
 import java.util.Properties;
 
-/**
- * Configuracion centralizada de la base de datos.
- * Los parametros se cargan desde {@code db.properties} en el classpath.
- * Permite cambiar host/credenciales sin recompilar.
- */
+
+
 public final class ConfiguracionBD {
 
     public static final String HOST;

@@ -12,16 +12,7 @@ import java.util.Deque;
 import java.util.EnumMap;
 import java.util.Map;
 
-/**
- * Pool de conexiones a MySQL organizado por rol.
- * Patron Singleton + Pool por rol.
- *
- * Uso:
- *   try (Connection con = GestorConexiones.getConexion(Rol.EMPLEADO)) { ... }
- *
- * No se necesita cerrar manualmente: el AutoCloseable de try-with-resources
- * devuelve la conexion al pool a traves del wrapper {@link ConexionPool}.
- */
+
 public class GestorConexiones {
 
     private static final Logger log = LoggerFactory.getLogger(GestorConexiones.class);
@@ -46,10 +37,7 @@ public class GestorConexiones {
 
     private GestorConexiones() {}
 
-    /**
-     * Devuelve una conexion del pool para el rol indicado.
-     * Si el pool esta vacio, crea una conexion nueva.
-     */
+   
     public static synchronized Connection getConexion(Rol rol) throws SQLException {
         Deque<Connection> pool = pools.get(rol);
         while (!pool.isEmpty()) {
@@ -67,10 +55,7 @@ public class GestorConexiones {
         return crearConexion(rol);
     }
 
-    /**
-     * Devuelve una conexion al pool para reutilizarla.
-     * Llamalo siempre en el bloque finally o usa try-with-resources.
-     */
+    /
     public static synchronized void liberarConexion(Rol rol, Connection con) {
         if (con == null) return;
         try {
@@ -89,7 +74,6 @@ public class GestorConexiones {
         }
     }
 
-    /** Comprueba si la BD es accesible al arrancar la aplicacion. */
     public static boolean testConexion() {
         try (Connection con = crearConexion(Rol.CLIENTE)) {
             boolean ok = con != null && con.isValid(5);
@@ -101,7 +85,6 @@ public class GestorConexiones {
         }
     }
 
-    /** Cierra todas las conexiones de todos los pools. Llamar en App.stop(). */
     public static synchronized void cerrarPool() {
         int total = 0;
         for (Map.Entry<Rol, Deque<Connection>> entry : pools.entrySet()) {

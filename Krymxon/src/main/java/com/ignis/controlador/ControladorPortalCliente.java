@@ -87,7 +87,7 @@ public class ControladorPortalCliente implements Initializable {
         cargar();
     }
 
-    // ── Columnas ─────────────────────────────────────────────────────────────
+    // ── Columnas 
 
     private void configurarColumnas() {
         colMarca.setCellValueFactory(c ->
@@ -133,7 +133,7 @@ public class ControladorPortalCliente implements Initializable {
         });
     }
 
-    // ── Carga de datos ────────────────────────────────────────────────────────
+    // ── Carga de datos 
 
     private void cargar() {
         try {
@@ -157,7 +157,7 @@ public class ControladorPortalCliente implements Initializable {
     @FXML private void buscar()    { cargar(); }
     @FXML private void refrescar() { if (buscarField != null) buscarField.clear(); cargar(); }
 
-    // ── Detalle del vehiculo ──────────────────────────────────────────────────
+    // ── Detalle del vehiculo
 
     private void actualizarDetalle(Vehiculo v) {
         if (v == null) {
@@ -203,7 +203,7 @@ public class ControladorPortalCliente implements Initializable {
         if (lblSinImagen != null) { lblSinImagen.setVisible(!cargada); lblSinImagen.setManaged(!cargada); }
     }
 
-    // ── Acciones del cliente ──────────────────────────────────────────────────
+    // ── Acciones del cliente 
 
     /**
      * Simula la solicitud de compra: muestra un dialogo con los datos del
@@ -374,8 +374,7 @@ public class ControladorPortalCliente implements Initializable {
         });
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
-
+    // ── Helpers 
     private TextField campo(GridPane g, String lbl, int row, String val) {
         TextField tf = new TextField(val != null ? val : "");
         tf.setPrefWidth(240);

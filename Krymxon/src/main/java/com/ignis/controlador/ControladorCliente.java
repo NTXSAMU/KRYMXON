@@ -219,7 +219,7 @@ public class ControladorCliente implements Initializable {
             () -> servicio.eliminar(sel.getId()));
     }
 
-    // ── Historial de compras ─────────────────────────────────────────────────
+    // ── Historial de compras 
     @FXML
     private void verHistorial() {
         Usuario sel = seleccionado(); if (sel == null) return;
@@ -278,7 +278,7 @@ public class ControladorCliente implements Initializable {
         dlg.showAndWait();
     }
 
-    // ── Helpers ───────────────────────────────────────────────────────────────
+    // ── Helpers
     private int contarCompras(int idCliente) {
         try (Connection con = GestorConexiones.getConexion(Rol.ADMIN);
              PreparedStatement ps = con.prepareStatement(

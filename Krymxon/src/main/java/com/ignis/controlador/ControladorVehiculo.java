@@ -89,7 +89,7 @@ public class ControladorVehiculo implements Initializable {
         configurarColumnas();
         tablaVehiculos.setItems(datos);
 
-        // ── Restricciones por rol ─────────────────────────────────────────────
+        // ── Restricciones por rol 
         boolean esEmpleado = Rol.EMPLEADO.equals(GestorSesion.getRol());
         if (btnNuevo    != null) { btnNuevo.setVisible(!esEmpleado);    btnNuevo.setManaged(!esEmpleado);    }
         if (btnEliminar != null) { btnEliminar.setVisible(!esEmpleado); btnEliminar.setManaged(!esEmpleado); }
@@ -117,7 +117,7 @@ public class ControladorVehiculo implements Initializable {
         cargar();
     }
 
-    // ── Configuracion de columnas con lambdas (sin PropertyValueFactory) ──────
+    // ── Configuracion de columnas con lambdas (sin PropertyValueFactory) 
 
     private void configurarColumnas() {
 
@@ -245,7 +245,7 @@ public class ControladorVehiculo implements Initializable {
         }
     }
 
-    // ── CRUD ──────────────────────────────────────────────────────────────────
+    // ── CRUD ─────
 
     private void cargar() {
         try {
@@ -308,7 +308,7 @@ public class ControladorVehiculo implements Initializable {
             return;
         }
 
-        // ── Cargar clientes activos ───────────────────────────────────────────
+        // ── Cargar clientes activos 
         List<Usuario> clientes;
         try {
             clientes = servicioUsuario.obtenerClientes();
@@ -323,7 +323,7 @@ public class ControladorVehiculo implements Initializable {
             return;
         }
 
-        // ── Dialogo de venta ─────────────────────────────────────────────────
+        // ── Dialogo de venta 
         Dialog<Venta> dlg = new Dialog<>();
         dlg.setTitle("💰 Registrar venta");
         dlg.setHeaderText(sel.getMarca() + " " + sel.getModelo() + " " + sel.getAnio()
@@ -425,7 +425,7 @@ public class ControladorVehiculo implements Initializable {
         });
     }
 
-    // ── Solicitud de nuevo vehiculo (solo Empleado) ───────────────────────────
+    // ── Solicitud de nuevo vehiculo (solo Empleado)
 
     @FXML
     private void solicitarVehiculo() {
@@ -510,7 +510,7 @@ public class ControladorVehiculo implements Initializable {
         });
     }
 
-    // ── Formulario de alta / edicion ──────────────────────────────────────────
+    // ── Formulario de alta / edicion 
 
     private void mostrarFormulario(Vehiculo v) {
         Dialog<Vehiculo> dlg = new Dialog<>();
@@ -532,7 +532,7 @@ public class ControladorVehiculo implements Initializable {
         TextField fPre  = campo(g, "Precio € *",   8, v != null && v.getPrecio() != null
                                                         ? v.getPrecio().toPlainString() : "");
         TextField fDesc  = campo(g, "Descripcion",  9, v != null ? v.getDescripcion()  : "");
-        // ── Selector de imagen con boton Examinar ─────────────────────────────
+        // ── Selector de imagen con boton Examinar 
         TextField fImgUrl = new TextField(v != null && v.getImagenUrl() != null ? v.getImagenUrl() : "");
         fImgUrl.setPrefWidth(180);
         fImgUrl.setPromptText("ej: ferrari-488.jpg");
