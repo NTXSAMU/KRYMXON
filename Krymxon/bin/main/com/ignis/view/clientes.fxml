@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ignis.controlador.ControladorCliente"
+      stylesheets="@../css/style.css" spacing="0">
+
+  <HBox styleClass="section-header" alignment="CENTER_LEFT" spacing="16">
+    <Label text="🧑‍💼  Clientes" styleClass="section-title-label"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Label fx:id="lblTotal" styleClass="label-muted"/>
+  </HBox>
+
+  <HBox spacing="8" style="-fx-padding:12 24;-fx-background-color:rgba(255,255,255,0.88);-fx-border-color:#e0d0d0;-fx-border-width:0 0 1 0;">
+    <TextField fx:id="buscarField" promptText="Buscar nombre, email…" prefWidth="280"
+               onKeyReleased="#buscarClientes"/>
+    <Button text="🔍" onAction="#buscarClientes" styleClass="btn-secondary"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Button text="🛒 Ver compras"      onAction="#verHistorial"    styleClass="btn-gold"/>
+    <Button text="➕ Nuevo cliente"    onAction="#nuevoCliente"    styleClass="btn-secondary"/>
+    <Button text="🔓 Desbloquear"      onAction="#desbloquear"     styleClass="btn-secondary"/>
+    <Button text="🔄 Activar/Desact"   onAction="#toggleActivo"    styleClass="btn-secondary"/>
+    <Button text="🗑 Eliminar"         onAction="#eliminarCliente" styleClass="btn-danger"/>
+    <Button text="🔄"                  onAction="#refrescar"        styleClass="btn-secondary"/>
+  </HBox>
+
+  <TableView fx:id="tablaClientes" VBox.vgrow="ALWAYS" style="-fx-padding:0 16 8 16;">
+    <columns>
+      <TableColumn fx:id="colId"        text="ID"         prefWidth="50"/>
+      <TableColumn fx:id="colNombre"    text="Nombre"     prefWidth="200"/>
+      <TableColumn fx:id="colEmail"     text="Email"      prefWidth="210"/>
+      <TableColumn fx:id="colTelefono"  text="Teléfono"   prefWidth="120"/>
+      <TableColumn fx:id="colEstado"    text="Estado"     prefWidth="120"/>
+      <TableColumn fx:id="colCompras"   text="Compras"    prefWidth="100"/>
+      <TableColumn fx:id="colFecha"     text="Registro"   prefWidth="140"/>
+    </columns>
+    <placeholder>
+      <Label text="No hay clientes registrados. Pulsa ➕ Nuevo cliente para añadir uno."
+             styleClass="label-muted"/>
+    </placeholder>
+  </TableView>
+  <Label fx:id="lblInfo" styleClass="label-muted"
+         text="Doble clic sobre un cliente para ver su historial de compras"
+         style="-fx-padding:4 24;-fx-font-size:11px;"/>
+</VBox>

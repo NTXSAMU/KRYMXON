@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<?import javafx.geometry.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ignis.controlador.ControladorVehiculo"
+      stylesheets="@../css/style.css" spacing="0">
+
+  <HBox styleClass="section-header" alignment="CENTER_LEFT" spacing="16">
+    <Label text="🚗  Gestión de Vehículos" styleClass="section-title-label"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Label fx:id="lblTotal" styleClass="label-muted"/>
+  </HBox>
+
+  <HBox spacing="8" style="-fx-padding:12 24;-fx-background-color:rgba(255,255,255,0.88);-fx-border-color:#e0d0d0;-fx-border-width:0 0 1 0;">
+    <TextField fx:id="buscarField" promptText="Buscar marca, modelo, matrícula…" prefWidth="300"
+               onKeyReleased="#buscarVehiculos"/>
+    <Button text="🔍" onAction="#buscarVehiculos" styleClass="btn-secondary"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Button text="⭐ Destacar / Quitar"      onAction="#toggleDestacado"    styleClass="btn-secondary"/>
+    <Button text="💰 Vender"                onAction="#venderVehiculo"    styleClass="btn-gold"/>
+    <Button text="✏️ Editar"                onAction="#editarVehiculo"    styleClass="btn-secondary"/>
+    <Button fx:id="btnEliminar" text="🗑 Eliminar" onAction="#eliminarVehiculo" styleClass="btn-danger"/>
+    <Button fx:id="btnNuevo"    text="➕ Nuevo"    onAction="#nuevoVehiculo"    styleClass="btn-gold"/>
+    <Button fx:id="btnSolicitar" text="📋 Solicitar vehículo" onAction="#solicitarVehiculo"
+            styleClass="btn-secondary" visible="false" managed="false"/>
+    <Button text="🔄"                       onAction="#refrescar"         styleClass="btn-secondary"/>
+  </HBox>
+
+  <!-- Contenido principal: tabla + panel de imagen -->
+  <HBox VBox.vgrow="ALWAYS" spacing="0">
+
+    <!-- Tabla de vehículos -->
+    <TableView fx:id="tablaVehiculos" HBox.hgrow="ALWAYS" style="-fx-padding:0 8 8 16;">
+      <columns>
+        <TableColumn fx:id="colMatricula"       text="Matrícula"        prefWidth="90"/>
+        <TableColumn fx:id="colMarca"           text="Marca"            prefWidth="100"/>
+        <TableColumn fx:id="colModelo"          text="Modelo"           prefWidth="140"/>
+        <TableColumn fx:id="colAnio"            text="Año"              prefWidth="55"/>
+        <TableColumn fx:id="colColor"           text="Color"            prefWidth="80"/>
+        <TableColumn fx:id="colKm"              text="Kilómetros"       prefWidth="110"/>
+        <TableColumn fx:id="colPrecio"          text="Precio"           prefWidth="120"/>
+        <TableColumn fx:id="colEstado"          text="Estado"           prefWidth="90"/>
+        <TableColumn fx:id="colDisponibilidad"  text="Disponibilidad"   prefWidth="110"/>
+        <TableColumn fx:id="colDestacado"       text="⭐"               prefWidth="45"/>
+      </columns>
+      <placeholder>
+        <Label text="No hay vehículos. Pulsa ➕ Nuevo para añadir uno." styleClass="label-muted"/>
+      </placeholder>
+    </TableView>
+
+    <!-- Panel lateral: imagen + detalles del vehículo seleccionado -->
+    <VBox fx:id="panelDetalle" spacing="12"
+          style="-fx-padding:16;-fx-background-color:rgba(255,255,255,0.92);-fx-border-color:#e0d0d0;-fx-border-width:0 0 0 1;"
+          prefWidth="260" minWidth="260">
+
+      <Label text="DETALLE DEL VEHÍCULO"
+             style="-fx-text-fill:#CC0000;-fx-font-size:9px;-fx-letter-spacing:1px;-fx-font-weight:bold;-fx-padding:0 0 4 0;"/>
+
+      <!-- Imagen del modelo -->
+      <StackPane style="-fx-background-color:#f0e8e8;-fx-border-color:#e0d0d0;-fx-border-radius:4;"
+                 prefHeight="160" prefWidth="228">
+        <ImageView fx:id="imgVehiculo" fitWidth="228" fitHeight="160" preserveRatio="true"/>
+        <Label fx:id="lblSinImagen" text="Sin imagen disponible"
+               style="-fx-text-fill:#aaaaaa;-fx-font-size:11px;"/>
+      </StackPane>
+
+      <!-- Nombre del vehículo -->
+      <Label fx:id="lblDetalleNombre" text="—"
+             style="-fx-text-fill:#1a1a1a;-fx-font-size:14px;-fx-font-weight:bold;-fx-wrap-text:true;" maxWidth="228"/>
+
+      <!-- Precio destacado -->
+      <Label fx:id="lblDetallePrecio" text="—"
+             style="-fx-text-fill:#CC0000;-fx-font-size:18px;-fx-font-weight:bold;"/>
+
+      <Separator style="-fx-background-color:#e0d0d0;"/>
+
+      <!-- Ficha técnica -->
+      <GridPane hgap="8" vgap="6">
+        <Label text="Combustible:"  style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Label fx:id="lblComb"      style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Label text="Potencia:"     style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <Label fx:id="lblCv"        style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <Label text="0-100 km/h:"   style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <Label fx:id="lblAcel"      style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <Label text="Kilómetros:"   style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <Label fx:id="lblKm"        style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+        <Label text="Estado:"       style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="4"/>
+        <Label fx:id="lblEstado"    style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="4"/>
+        <Label text="Disponib.:"    style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="5"/>
+        <Label fx:id="lblDisp"      style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="5"/>
+      </GridPane>
+
+      <Separator style="-fx-background-color:#e0d0d0;"/>
+
+      <!-- Descripción -->
+      <Label text="DESCRIPCIÓN" style="-fx-text-fill:#CC0000;-fx-font-size:9px;-fx-letter-spacing:1px;-fx-font-weight:bold;"/>
+      <Label fx:id="lblDesc" text="Selecciona un vehículo para ver sus detalles."
+             style="-fx-text-fill:#555555;-fx-font-size:11px;-fx-wrap-text:true;" maxWidth="228"
+             wrapText="true"/>
+    </VBox>
+
+  </HBox>
+
+  <Label fx:id="lblInfo" styleClass="label-muted" style="-fx-padding:4 24;-fx-font-size:11px;"/>
+</VBox>

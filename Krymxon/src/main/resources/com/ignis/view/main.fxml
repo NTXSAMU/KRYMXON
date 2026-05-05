@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<BorderPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:id="mainPane"
+            fx:controller="com.ignis.controlador.ControladorMain"
+            styleClass="main-border-pane"
+            stylesheets="@../css/style.css">
+
+  <!-- ── SIDEBAR ── -->
+  <left>
+    <VBox styleClass="sidebar" spacing="2">
+      <HBox alignment="CENTER"
+            style="-fx-background-color:#ffffff;-fx-padding:10 8 10 8;-fx-pref-width:Infinity;-fx-min-width:230px;">
+        <ImageView fitWidth="180" fitHeight="80" preserveRatio="true">
+          <image><Image url="@../images/LOGO.png"/></image>
+        </ImageView>
+      </HBox>
+      <Separator style="-fx-background-color:rgba(0,0,0,0.18);"/>
+
+      <Button fx:id="btnDashboard" text="📊  Dashboard"   onAction="#mostrarDashboard"  styleClass="nav-button,active"/>
+      <Button fx:id="btnVehiculos" text="🚗  Vehículos"   onAction="#mostrarVehiculos"  styleClass="nav-button"/>
+      <Button fx:id="btnClientes"  text="🧑‍💼  Clientes"    onAction="#mostrarClientes"   styleClass="nav-button"/>
+      <Button fx:id="btnVentas"    text="💰  Ventas"      onAction="#mostrarVentas"     styleClass="nav-button"/>
+      <Button fx:id="btnConsultas" text="✉️  Consultas"   onAction="#mostrarConsultas"  styleClass="nav-button"/>
+      <Button fx:id="btnPortalCliente" text="🛍  Portal Cliente" onAction="#mostrarPortalCliente" styleClass="nav-button"/>
+
+      <!-- Solo visible para ADMIN -->
+      <Separator fx:id="sepAdmin" style="-fx-background-color:rgba(0,0,0,0.18);"/>
+      <Label fx:id="lblSeccionAdmin" text="ADMINISTRACIÓN"
+             style="-fx-text-fill:rgba(0,0,0,0.55);-fx-font-size:9px;-fx-padding:8 16 2 16;-fx-letter-spacing:1px;"/>
+      <Button fx:id="btnUsuarios"  text="👥  Personal"    onAction="#mostrarUsuarios"   styleClass="nav-button"/>
+
+      <Region VBox.vgrow="ALWAYS"/>
+      <Separator style="-fx-background-color:rgba(0,0,0,0.18);"/>
+
+      <VBox spacing="2" style="-fx-padding:12 16;">
+        <Label fx:id="lblUsuario"     text="—" style="-fx-text-fill:#1a1a1a;-fx-font-size:13px;-fx-font-weight:bold;-fx-font-family:'Fought Knight';"/>
+        <Label fx:id="lblRol"         text="—" style="-fx-text-fill:rgba(0,0,0,0.65);-fx-font-size:11px;-fx-font-family:'Fought Knight';"/>
+        <Label fx:id="lblInactividad" text="⏱ Sesión activa"
+               style="-fx-text-fill:rgba(0,0,0,0.50);-fx-font-size:9px;-fx-padding:4 0 0 0;"/>
+      </VBox>
+      <Button text="⬡  Cerrar sesión" onAction="#onLogout"
+              styleClass="nav-button" style="-fx-text-fill:#5a0000;"/>
+    </VBox>
+  </left>
+
+</BorderPane>

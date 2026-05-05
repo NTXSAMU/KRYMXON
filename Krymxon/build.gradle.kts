@@ -1,0 +1,71 @@
+plugins {
+    id("java")
+    id("application")
+    id("org.openjfx.javafxplugin") version "0.1.0"
+}
+
+group = "com.ignis"
+version = "1.0.0"
+
+java {
+    sourceCompatibility = JavaVersion.VERSION_21
+    targetCompatibility = JavaVersion.VERSION_21
+}
+
+repositories {
+    mavenCentral()
+}
+
+javafx {
+    version = "21"
+    modules = listOf("javafx.controls", "javafx.fxml", "javafx.graphics", "javafx.base")
+}
+
+dependencies {
+    implementation("com.mysql:mysql-connector-j:8.3.0")
+    implementation("org.mindrot:jbcrypt:0.4")
+    implementation("com.itextpdf:itext7-core:7.2.5")
+    implementation("org.apache.poi:poi-ooxml:5.2.5")
+    compileOnly("org.projectlombok:lombok:1.18.30")
+    annotationProcessor("org.projectlombok:lombok:1.18.30")
+    implementation("ch.qos.logback:logback-classic:1.4.14")
+    testImplementation("org.junit.jupiter:junit-jupiter-api:5.10.2")
+    testImplementation("org.junit.jupiter:junit-jupiter-params:5.10.2")
+    testRuntimeOnly("org.junit.jupiter:junit-jupiter-engine:5.10.2")
+    testImplementation("org.junit.platform:junit-platform-launcher:1.11.3")
+    testCompileOnly("org.projectlombok:lombok:1.18.30")
+    testAnnotationProcessor("org.projectlombok:lombok:1.18.30")
+}
+
+tasks.test {
+    useJUnitPlatform()
+}
+
+application {
+    mainClass.set(
+        if (project.hasProperty("mainClass")) project.property("mainClass").toString()
+        else "com.ignis.Main"
+    )
+}
+
+tasks.withType<JavaCompile> {
+    options.encoding = "UTF-8"
+}
+
+tasks.jar {
+    manifest {
+        attributes["Main-Class"] = "com.ignis.Main"
+    }
+    from(configurations.runtimeClasspath.get().map { if (it.isDirectory) it else zipTree(it) })
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+}
+
+tasks.named<JavaExec>("run") {
+    jvmArgs = listOf(
+        "--add-opens", "javafx.graphics/com.sun.javafx.application=ALL-UNNAMED",
+        "--add-opens", "javafx.base/com.sun.javafx=ALL-UNNAMED",
+        "--add-opens", "javafx.controls/com.sun.javafx.scene.control=ALL-UNNAMED",
+        "-Dfile.encoding=UTF-8",
+        "-Dstdout.encoding=UTF-8"
+    )
+}

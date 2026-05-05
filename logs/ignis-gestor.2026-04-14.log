@@ -1,0 +1,1143 @@
+2026-04-14 15:31:34.719 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 15:31:34.741 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 15:31:35.348 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Conexión a la BD verificada correctamente
+2026-04-14 15:31:36.122 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 15:31:36.123 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 15:31:53.329 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 15:31:53.344 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 15:31:53.763 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Conexión a la BD verificada correctamente
+2026-04-14 15:31:54.572 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 15:31:54.575 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 15:32:13.533 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Cliente]
+2026-04-14 15:32:13.636 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 15:32:13.945 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 15:32:15.349 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:15.351 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Login exitoso — usuario: 'admin', rol: Administrador
+2026-04-14 15:32:15.361 [JavaFX Application Thread] INFO  c.ignis.controlador.ControladorLogin - Acceso concedido, navegando al panel principal
+2026-04-14 15:32:15.545 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:15.561 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:15.562 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:15.564 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:15.566 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:15.568 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:15.569 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:15.570 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:15.571 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:15.574 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:15.578 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:15.580 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:15.835 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 15:32:15.838 [JavaFX Application Thread] INFO  c.i.m.utilidades.GestorInactividad - GestorInactividad iniciado — timeout: 5 min
+2026-04-14 15:32:15.876 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Main
+2026-04-14 15:32:19.235 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:19.239 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:28.189 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:28.192 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:31.635 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:31.638 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:46.087 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:46.097 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:51.444 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:51.454 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:52.374 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:52.376 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:56.722 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:56.724 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:56.739 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:32:56.741 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:32:56.765 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 15:32:56.776 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:06.810 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 15:33:06.821 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:08.312 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 15:33:08.339 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:12.665 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 15:33:12.675 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:17.654 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:17.657 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:24.511 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:24.512 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:24.513 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:24.514 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:24.514 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:24.516 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:24.516 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:24.518 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:24.519 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:24.522 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:24.522 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:24.523 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:26.650 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:26.652 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:27.734 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 15:33:27.739 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 15:33:49.746 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 15:33:49.749 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 2 conexiones liberadas.
+2026-04-14 15:33:49.749 [JavaFX Application Thread] INFO  com.ignis.vista.Aplicacion - Aplicación cerrada correctamente
+2026-04-14 15:33:49.764 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 15:33:49.767 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.
+2026-04-14 15:33:50.721 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 15:33:50.722 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.
+2026-04-14 15:33:50.722 [JavaFX Application Thread] INFO  com.ignis.vista.Aplicacion - Aplicación cerrada correctamente
+2026-04-14 15:33:50.750 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 15:33:50.750 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.
+2026-04-14 17:21:07.076 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 17:21:07.086 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 17:21:07.371 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Conexión a la BD verificada correctamente
+2026-04-14 17:21:07.902 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 17:21:07.903 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 17:21:17.060 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Cliente]
+2026-04-14 17:21:17.141 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 17:21:17.451 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 17:21:17.477 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:17.486 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Login exitoso — usuario: 'admin', rol: Administrador
+2026-04-14 17:21:17.495 [JavaFX Application Thread] INFO  c.ignis.controlador.ControladorLogin - Acceso concedido, navegando al panel principal
+2026-04-14 17:21:17.659 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:17.671 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:17.672 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:17.674 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:17.674 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:17.676 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:17.677 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:17.678 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:17.678 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:17.680 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:17.681 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:17.684 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:17.883 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 17:21:17.885 [JavaFX Application Thread] INFO  c.i.m.utilidades.GestorInactividad - GestorInactividad iniciado — timeout: 5 min
+2026-04-14 17:21:17.912 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Main
+2026-04-14 17:21:22.129 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:22.149 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:23.171 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:23.173 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:23.191 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:23.193 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:23.231 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 17:21:23.240 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:24.841 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 17:21:24.847 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:25.589 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:25.593 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:27.382 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:27.384 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:29.061 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:29.063 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:30.386 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:30.389 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:30.882 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:30.883 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:30.883 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:30.884 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:30.884 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:30.885 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:30.885 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:30.886 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:30.886 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:30.888 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:30.889 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:30.889 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:32.752 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:32.754 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:21:35.872 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:21:35.874 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:18.580 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:18.582 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:18.945 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:18.946 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:18.954 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:18.955 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:18.971 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 17:22:18.987 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:29.469 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 17:22:29.475 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:29.895 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:29.896 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:29.896 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:29.897 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:29.897 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:29.898 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:29.899 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:29.900 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:29.900 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:29.900 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:29.902 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:29.904 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:37.341 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:37.342 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:44.663 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:44.665 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:44.671 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 17:22:44.672 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:44.684 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 17:22:44.694 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:22:45.138 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 17:22:45.146 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 17:28:53.898 [JavaFX Application Thread] WARN  c.i.m.utilidades.GestorInactividad - GestorInactividad — 1 minuto para cierre automático de sesión
+2026-04-14 17:29:53.900 [JavaFX Application Thread] WARN  c.i.m.utilidades.GestorInactividad - GestorInactividad — sesión cerrada por inactividad (5 min)
+2026-04-14 17:29:53.901 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 17:29:53.905 [JavaFX Application Thread] WARN  com.ignis.vista.Aplicacion - Sesión cerrada automáticamente por inactividad de 5 min
+2026-04-14 17:29:53.906 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Logout — usuario: 'admin'
+2026-04-14 17:29:53.940 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 17:29:53.941 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 17:33:09.368 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 17:33:09.371 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 2 conexiones liberadas.
+2026-04-14 17:33:09.371 [JavaFX Application Thread] INFO  com.ignis.vista.Aplicacion - Aplicación cerrada correctamente
+2026-04-14 17:33:09.395 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 17:33:09.395 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.
+2026-04-14 17:55:31.491 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 17:55:31.499 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 17:55:31.907 [JavaFX Application Thread] ERROR c.i.modelo.datos.GestorConexiones - Error al verificar la BD: Access denied for user 'ignis_cliente'@'localhost' (using password: YES)
+2026-04-14 17:58:28.813 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 17:58:28.822 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 17:58:29.132 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Conexión a la BD verificada correctamente
+2026-04-14 17:58:29.502 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 17:58:29.502 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 17:59:15.091 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Cliente]
+2026-04-14 17:59:15.129 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 17:59:15.131 [JavaFX Application Thread] WARN  c.i.m.servicio.ServicioAutenticacion - Login fallido — usuario no encontrado: 'samuel'
+2026-04-14 17:59:59.546 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Cliente] — disponibles: 0
+2026-04-14 17:59:59.548 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 17:59:59.548 [JavaFX Application Thread] WARN  c.i.m.servicio.ServicioAutenticacion - Login fallido — usuario no encontrado: 'samuel'
+2026-04-14 18:00:57.134 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:00:57.136 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 1 conexiones liberadas.
+2026-04-14 18:00:57.136 [JavaFX Application Thread] INFO  com.ignis.vista.Aplicacion - Aplicación cerrada correctamente
+2026-04-14 18:00:57.148 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:00:57.148 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.
+2026-04-14 18:01:01.648 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 18:01:01.658 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 18:01:01.947 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Conexión a la BD verificada correctamente
+2026-04-14 18:01:02.369 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:01:02.370 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 18:01:29.705 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Cliente]
+2026-04-14 18:01:29.740 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 18:01:30.010 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:01:30.030 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:30.030 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Contraseña de 'samuel' convertida a BCrypt en primer login
+2026-04-14 18:01:30.031 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:30.034 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:30.035 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Login exitoso — usuario: 'samuel', rol: Administrador
+2026-04-14 18:01:30.036 [JavaFX Application Thread] INFO  c.ignis.controlador.ControladorLogin - Acceso concedido, navegando al panel principal
+2026-04-14 18:01:30.100 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:30.102 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:30.103 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:30.104 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:30.105 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:30.105 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:30.106 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:30.107 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:30.107 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:30.109 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:30.110 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:30.111 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:30.291 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:01:30.292 [JavaFX Application Thread] INFO  c.i.m.utilidades.GestorInactividad - GestorInactividad iniciado — timeout: 5 min
+2026-04-14 18:01:30.310 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Main
+2026-04-14 18:01:31.795 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:31.800 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:39.081 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:39.082 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:43.976 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:43.978 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:44.748 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:44.750 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:45.148 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:45.149 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:45.639 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:45.640 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:45.649 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:45.651 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:45.670 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:01:45.675 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:46.560 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:01:46.568 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:47.234 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:47.235 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:47.236 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:47.237 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:47.237 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:47.238 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:47.238 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:47.239 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:47.240 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:47.241 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:47.241 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:47.242 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:47.925 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:01:47.927 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:01:59.196 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:01:59.198 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 2 conexiones liberadas.
+2026-04-14 18:01:59.198 [JavaFX Application Thread] INFO  com.ignis.vista.Aplicacion - Aplicación cerrada correctamente
+2026-04-14 18:01:59.222 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:01:59.223 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.
+2026-04-14 18:04:47.189 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 18:04:47.198 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 18:04:47.400 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Conexión a la BD verificada correctamente
+2026-04-14 18:04:47.808 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:04:47.808 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 18:04:58.576 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Cliente]
+2026-04-14 18:04:58.614 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 18:04:58.882 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:04:58.895 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:04:58.896 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Login exitoso — usuario: 'samuel', rol: Administrador
+2026-04-14 18:04:58.896 [JavaFX Application Thread] INFO  c.ignis.controlador.ControladorLogin - Acceso concedido, navegando al panel principal
+2026-04-14 18:04:58.934 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:04:58.936 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:04:58.937 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:04:58.937 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:04:58.937 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:04:58.938 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:04:58.938 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:04:58.939 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:04:58.940 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:04:58.941 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:04:58.941 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:04:58.943 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:04:59.087 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:04:59.090 [JavaFX Application Thread] INFO  c.i.m.utilidades.GestorInactividad - GestorInactividad iniciado — timeout: 5 min
+2026-04-14 18:04:59.117 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Main
+2026-04-14 18:05:00.458 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:00.463 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:15.802 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:15.804 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:15.820 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:15.822 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:15.861 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:05:15.874 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:16.557 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:05:16.564 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:17.525 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:17.527 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:21.184 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:21.186 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:25.602 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:25.604 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:37.360 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:37.362 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:37.362 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:37.363 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:37.363 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:37.364 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:37.364 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:37.366 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:37.366 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:37.367 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:37.367 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:37.367 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:37.831 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:37.833 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:38.173 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:38.174 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:38.179 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:38.180 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:38.193 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:05:38.200 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:38.740 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:05:38.747 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:39.405 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:39.407 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:40.011 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:40.014 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:47.966 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:47.967 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:48.383 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:48.384 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:55.875 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:55.877 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:56.348 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:56.348 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:57.177 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:57.178 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:57.183 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:57.185 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:57.193 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:05:57.198 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:58.067 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:05:58.074 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:59.018 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:59.019 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:59.025 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:05:59.026 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:05:59.035 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:05:59.041 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:00.623 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:06:00.627 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:00.627 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:00.628 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:00.629 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:00.630 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:00.630 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:00.631 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:00.631 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:00.633 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:00.633 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:00.634 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:25.841 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:25.844 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:26.584 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:26.586 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:26.590 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:26.591 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:26.599 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:06:26.611 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:27.298 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:06:27.301 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:27.856 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:27.858 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:27.866 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:27.867 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:27.877 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:06:27.883 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:52.807 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:06:52.811 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:54.733 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:54.734 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:06:57.225 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:06:57.226 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:03.985 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:07:03.986 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:03.993 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:07:03.994 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:04.014 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:07:04.018 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:04.675 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:07:04.680 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:05.070 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:07:05.071 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:05.071 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:07:05.072 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:05.072 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:07:05.073 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:05.073 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:07:05.074 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:05.075 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:07:05.076 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:07:05.076 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:07:05.076 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:11:29.382 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:11:29.386 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 2 conexiones liberadas.
+2026-04-14 18:11:29.387 [JavaFX Application Thread] INFO  com.ignis.vista.Aplicacion - Aplicación cerrada correctamente
+2026-04-14 18:11:29.409 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:11:29.409 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.
+2026-04-14 18:11:34.225 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 18:11:34.235 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 18:11:34.459 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Conexión a la BD verificada correctamente
+2026-04-14 18:11:34.934 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:11:34.935 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 18:11:50.125 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Cliente]
+2026-04-14 18:11:50.159 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 18:11:50.446 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:11:50.462 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:11:50.463 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Login exitoso — usuario: 'samuel', rol: Administrador
+2026-04-14 18:11:50.465 [JavaFX Application Thread] INFO  c.ignis.controlador.ControladorLogin - Acceso concedido, navegando al panel principal
+2026-04-14 18:11:50.524 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:11:50.527 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:11:50.528 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:11:50.529 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:11:50.529 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:11:50.530 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:11:50.530 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:11:50.531 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:11:50.531 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:11:50.533 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:11:50.533 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:11:50.534 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:11:50.675 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:11:50.677 [JavaFX Application Thread] INFO  c.i.m.utilidades.GestorInactividad - GestorInactividad iniciado — timeout: 5 min
+2026-04-14 18:11:50.693 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Main
+2026-04-14 18:12:39.907 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:12:39.910 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 2 conexiones liberadas.
+2026-04-14 18:12:39.910 [JavaFX Application Thread] INFO  com.ignis.vista.Aplicacion - Aplicación cerrada correctamente
+2026-04-14 18:12:39.937 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:12:39.937 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.
+2026-04-14 18:12:44.145 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuración BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-14 18:12:44.153 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-14 18:12:44.365 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Conexión a la BD verificada correctamente
+2026-04-14 18:12:44.787 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:12:44.787 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Login
+2026-04-14 18:14:23.400 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Cliente]
+2026-04-14 18:14:23.514 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 18:14:23.514 [JavaFX Application Thread] WARN  c.i.m.servicio.ServicioAutenticacion - Login denegado — rol Cliente no tiene acceso al panel: 'alejandro.vega'
+2026-04-14 18:15:00.212 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Cliente] — disponibles: 0
+2026-04-14 18:15:00.213 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Cliente] — disponibles: 1
+2026-04-14 18:15:00.470 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:00.489 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:00.489 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Contraseña de 'daniel' convertida a BCrypt en primer login
+2026-04-14 18:15:00.491 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:00.494 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:00.495 [JavaFX Application Thread] INFO  c.i.m.servicio.ServicioAutenticacion - Login exitoso — usuario: 'daniel', rol: Empleado
+2026-04-14 18:15:00.495 [JavaFX Application Thread] INFO  c.ignis.controlador.ControladorLogin - Acceso concedido, navegando al panel principal
+2026-04-14 18:15:00.534 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:00.536 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:00.536 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:00.537 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:00.537 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:00.538 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:00.538 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:00.539 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:00.539 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:00.541 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:00.542 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:00.543 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:00.688 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:15:00.691 [JavaFX Application Thread] INFO  c.i.m.utilidades.GestorInactividad - GestorInactividad iniciado — timeout: 5 min
+2026-04-14 18:15:00.709 [JavaFX Application Thread] DEBUG com.ignis.vista.Aplicacion - Navegando a vista: Main
+2026-04-14 18:15:02.087 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:02.094 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.085 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:03.087 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.106 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:03.107 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.115 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.119 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.123 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.126 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.141 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.145 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.145 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.149 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.151 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.154 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.155 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.158 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.162 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.165 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.169 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.174 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.178 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.182 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.186 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.189 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.193 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.196 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.201 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.205 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.208 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.213 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.216 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.219 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.224 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.227 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.231 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.234 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:03.238 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:03.242 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.244 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.249 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.688 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:04.691 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.696 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:04.699 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.702 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.709 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.709 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.714 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.723 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.726 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.728 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.732 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.733 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.736 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.737 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.741 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.743 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.746 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.749 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.753 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.755 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.759 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.762 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.765 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.769 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.772 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.775 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.779 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.783 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.786 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.789 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.793 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.796 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.799 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.802 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.806 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:04.809 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:04.813 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:05.609 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:05.613 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:06.099 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:06.103 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:06.673 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:06.678 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:07.211 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:07.213 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:07.666 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:07.668 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.279 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:08.281 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.685 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:08.687 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.693 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:08.694 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.701 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.707 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.708 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.711 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.718 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.722 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.723 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.726 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.727 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.729 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.731 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.734 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.735 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.738 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.739 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.744 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.745 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.748 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.751 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.754 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.755 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.758 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.759 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.763 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.765 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.768 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.770 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.774 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.776 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.779 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.782 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.786 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:08.788 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:08.792 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:09.417 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:09.422 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.191 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:23.193 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.205 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:23.206 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.209 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.212 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.213 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.216 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.223 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.225 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.226 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.229 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.232 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.234 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.235 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.238 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.239 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.242 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.244 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.246 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.248 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.251 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.253 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.255 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.257 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.259 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.262 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.265 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.271 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.274 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.276 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.279 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.281 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.284 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.285 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.288 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.291 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.294 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.668 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.671 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:23.957 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:23.959 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:24.347 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:24.351 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:30.038 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:30.041 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:30.689 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:30.690 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:31.417 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:31.419 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:32.389 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:32.392 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:55.609 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:55.610 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.005 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:56.007 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.012 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:15:56.013 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.015 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.018 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.019 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.023 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.036 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.039 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.039 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.044 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.045 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.048 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.048 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.052 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.055 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.061 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.064 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.069 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.072 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.075 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.078 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.082 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.085 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.090 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.092 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.096 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.099 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.103 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.105 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.109 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.111 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.116 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.118 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.122 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:56.124 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:56.129 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:15:59.595 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:15:59.598 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:16:00.216 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:16:00.219 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:16:02.004 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:16:02.008 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:16:02.489 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:16:02.491 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:02.419 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:02.420 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.326 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:03.328 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.339 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:03.340 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.344 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.358 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.359 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.363 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.370 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.373 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.374 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.378 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.379 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.381 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.382 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.384 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.386 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.389 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.391 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.394 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.397 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.400 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.402 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.406 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.408 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.411 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.413 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.418 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.419 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.423 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.426 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.431 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.433 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.438 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.440 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.444 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:03.446 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:03.449 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:04.061 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:04.064 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:04.993 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:04.994 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:04.995 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:04.995 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:04.996 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:04.997 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:04.997 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:04.998 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:04.998 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:04.999 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:04.999 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:04.999 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:06.866 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:06.867 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.303 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:07.304 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.314 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:07.316 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.318 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.323 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.324 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.328 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.336 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.340 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.341 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.343 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.344 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.348 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.349 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.353 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.354 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.359 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.360 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.363 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.366 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.369 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.371 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.376 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.378 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.382 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.384 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.391 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.392 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.396 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.398 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.402 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.404 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.407 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.408 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.411 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:07.412 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:07.418 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:08.032 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:08.035 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.099 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:11.100 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.106 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:11.107 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.109 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.114 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.115 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.117 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.124 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.129 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.129 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.132 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.133 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.136 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.137 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.141 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.142 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.146 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.147 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.150 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.151 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.154 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.156 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.159 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.162 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.165 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.166 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.169 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.172 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.175 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.177 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.179 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.182 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.186 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.188 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.191 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:11.192 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:11.196 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:23.763 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:23.766 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:24.464 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:24.464 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:25.261 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:25.262 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:26.810 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:26.811 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:26.812 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:26.813 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:26.813 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:26.814 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:26.814 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:26.816 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:26.816 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:26.817 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:26.818 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:26.819 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:32.344 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:32.347 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:33.571 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:33.576 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:33.577 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:33.579 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:33.580 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:33.581 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:33.581 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:33.582 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:33.583 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:33.583 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:33.584 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:33.584 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:36.076 [JavaFX Application Thread] ERROR c.ignis.controlador.ControladorMain - Error cargando vista 'vehiculos': Error resolving onAction='#solicitarVehiculo', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/luque/Downloads/ignis-gestor/ignis-gestor/bin/main/com/ignis/view/vehiculos.fxml:27
+
+javafx.fxml.LoadException: Error resolving onAction='#solicitarVehiculo', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/luque/Downloads/ignis-gestor/ignis-gestor/bin/main/com/ignis/view/vehiculos.fxml:27
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2718)
+	at javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:623)
+	at javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:783)
+	at javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2969)
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2654)
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563)
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531)
+	at com.ignis.controlador.ControladorMain.cargarVista(ControladorMain.java:134)
+	at com.ignis.controlador.ControladorMain.mostrarVehiculos(ControladorMain.java:97)
+	at com.ignis.controlador.ControladorMain.navegarDesdeHijo(ControladorMain.java:111)
+	at com.ignis.controlador.ControladorDashboard.navegar(ControladorDashboard.java:80)
+	at com.ignis.controlador.ControladorDashboard.irVehiculos(ControladorDashboard.java:70)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270)
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1855)
+	at javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726)
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.scene.Node.fireEvent(Node.java:8875)
+	at javafx.scene.control.Button.fire(Button.java:203)
+	at com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207)
+	at com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.scene.Scene$MouseHandler.process(Scene.java:3984)
+	at javafx.scene.Scene.processMouseEvent(Scene.java:1890)
+	at javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at com.sun.glass.ui.View.handleMouseEvent(View.java:551)
+	at com.sun.glass.ui.View.notifyMouse(View.java:937)
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185)
+	at java.base/java.lang.Thread.run(Unknown Source)
+2026-04-14 18:17:49.173 [JavaFX Application Thread] ERROR c.ignis.controlador.ControladorMain - Error cargando vista 'vehiculos': Error resolving onAction='#solicitarVehiculo', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/luque/Downloads/ignis-gestor/ignis-gestor/bin/main/com/ignis/view/vehiculos.fxml:27
+
+javafx.fxml.LoadException: Error resolving onAction='#solicitarVehiculo', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/luque/Downloads/ignis-gestor/ignis-gestor/bin/main/com/ignis/view/vehiculos.fxml:27
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2718)
+	at javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:623)
+	at javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:783)
+	at javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2969)
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2654)
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563)
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531)
+	at com.ignis.controlador.ControladorMain.cargarVista(ControladorMain.java:134)
+	at com.ignis.controlador.ControladorMain.mostrarVehiculos(ControladorMain.java:97)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270)
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1855)
+	at javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726)
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.scene.Node.fireEvent(Node.java:8875)
+	at javafx.scene.control.Button.fire(Button.java:203)
+	at com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207)
+	at com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.scene.Scene$MouseHandler.process(Scene.java:3984)
+	at javafx.scene.Scene.processMouseEvent(Scene.java:1890)
+	at javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at com.sun.glass.ui.View.handleMouseEvent(View.java:551)
+	at com.sun.glass.ui.View.notifyMouse(View.java:937)
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185)
+	at java.base/java.lang.Thread.run(Unknown Source)
+2026-04-14 18:17:51.066 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:51.067 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.076 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Reutilizando conexión del pool [Administrador] — disponibles: 0
+2026-04-14 18:17:51.077 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.080 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.083 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.084 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.088 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.101 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.111 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.116 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.119 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.120 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.124 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.124 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.128 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.129 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.132 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.134 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.139 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.140 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.144 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.146 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.148 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.151 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.154 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.156 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.160 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.165 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.169 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.170 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.173 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.175 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.178 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.180 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.183 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.185 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Creando nueva conexión para rol [Administrador]
+2026-04-14 18:17:51.189 [JavaFX Application Thread] DEBUG c.i.modelo.datos.GestorConexiones - Conexión devuelta al pool [Administrador] — disponibles: 1
+2026-04-14 18:17:51.637 [JavaFX Application Thread] ERROR c.ignis.controlador.ControladorMain - Error cargando vista 'vehiculos': Error resolving onAction='#solicitarVehiculo', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/luque/Downloads/ignis-gestor/ignis-gestor/bin/main/com/ignis/view/vehiculos.fxml:27
+
+javafx.fxml.LoadException: Error resolving onAction='#solicitarVehiculo', either the event handler is not in the Namespace or there is an error in the script.
+/C:/Users/luque/Downloads/ignis-gestor/ignis-gestor/bin/main/com/ignis/view/vehiculos.fxml:27
+
+	at javafx.fxml.FXMLLoader.constructLoadException(FXMLLoader.java:2718)
+	at javafx.fxml.FXMLLoader$Element.processEventHandlerAttributes(FXMLLoader.java:623)
+	at javafx.fxml.FXMLLoader$ValueElement.processEndElement(FXMLLoader.java:783)
+	at javafx.fxml.FXMLLoader.processEndElement(FXMLLoader.java:2969)
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2654)
+	at javafx.fxml.FXMLLoader.loadImpl(FXMLLoader.java:2563)
+	at javafx.fxml.FXMLLoader.load(FXMLLoader.java:2531)
+	at com.ignis.controlador.ControladorMain.cargarVista(ControladorMain.java:134)
+	at com.ignis.controlador.ControladorMain.mostrarVehiculos(ControladorMain.java:97)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at com.sun.javafx.reflect.Trampoline.invoke(MethodUtil.java:72)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(Unknown Source)
+	at java.base/java.lang.reflect.Method.invoke(Unknown Source)
+	at com.sun.javafx.reflect.MethodUtil.invoke(MethodUtil.java:270)
+	at com.sun.javafx.fxml.MethodHelper.invoke(MethodHelper.java:84)
+	at javafx.fxml.FXMLLoader$MethodHandler.invoke(FXMLLoader.java:1855)
+	at javafx.fxml.FXMLLoader$ControllerMethodEventHandler.handle(FXMLLoader.java:1726)
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:86)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:49)
+	at javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.scene.Node.fireEvent(Node.java:8875)
+	at javafx.scene.control.Button.fire(Button.java:203)
+	at com.sun.javafx.scene.control.behavior.ButtonBehavior.mouseReleased(ButtonBehavior.java:207)
+	at com.sun.javafx.scene.control.inputmap.InputMap.handle(InputMap.java:274)
+	at com.sun.javafx.event.CompositeEventHandler$NormalEventHandlerRecord.handleBubblingEvent(CompositeEventHandler.java:247)
+	at com.sun.javafx.event.CompositeEventHandler.dispatchBubblingEvent(CompositeEventHandler.java:80)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:232)
+	at com.sun.javafx.event.EventHandlerManager.dispatchBubblingEvent(EventHandlerManager.java:189)
+	at com.sun.javafx.event.CompositeEventDispatcher.dispatchBubblingEvent(CompositeEventDispatcher.java:59)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:58)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.BasicEventDispatcher.dispatchEvent(BasicEventDispatcher.java:56)
+	at com.sun.javafx.event.EventDispatchChainImpl.dispatchEvent(EventDispatchChainImpl.java:114)
+	at com.sun.javafx.event.EventUtil.fireEventImpl(EventUtil.java:74)
+	at com.sun.javafx.event.EventUtil.fireEvent(EventUtil.java:54)
+	at javafx.event.Event.fireEvent(Event.java:198)
+	at javafx.scene.Scene$MouseHandler.process(Scene.java:3984)
+	at javafx.scene.Scene.processMouseEvent(Scene.java:1890)
+	at javafx.scene.Scene$ScenePeerListener.mouseEvent(Scene.java:2708)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:411)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler$MouseEventNotification.run(GlassViewEventHandler.java:301)
+	at java.base/java.security.AccessController.doPrivileged(Unknown Source)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.lambda$handleMouseEvent$2(GlassViewEventHandler.java:450)
+	at com.sun.javafx.tk.quantum.QuantumToolkit.runWithoutRenderLock(QuantumToolkit.java:424)
+	at com.sun.javafx.tk.quantum.GlassViewEventHandler.handleMouseEvent(GlassViewEventHandler.java:449)
+	at com.sun.glass.ui.View.handleMouseEvent(View.java:551)
+	at com.sun.glass.ui.View.notifyMouse(View.java:937)
+	at com.sun.glass.ui.win.WinApplication._runLoop(Native Method)
+	at com.sun.glass.ui.win.WinApplication.lambda$runLoop$3(WinApplication.java:185)
+	at java.base/java.lang.Thread.run(Unknown Source)
+2026-04-14 18:17:53.582 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:17:53.584 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 2 conexiones liberadas.
+2026-04-14 18:17:53.584 [JavaFX Application Thread] INFO  com.ignis.vista.Aplicacion - Aplicación cerrada correctamente
+2026-04-14 18:17:53.602 [JavaFX Application Thread] DEBUG c.i.m.utilidades.GestorInactividad - GestorInactividad detenido
+2026-04-14 18:17:53.602 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Pool cerrado. 0 conexiones liberadas.

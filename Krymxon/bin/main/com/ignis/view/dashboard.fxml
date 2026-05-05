@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
+<ScrollPane xmlns="http://javafx.com/javafx/21"
+            xmlns:fx="http://javafx.com/fxml/1"
+            fx:controller="com.ignis.controlador.ControladorDashboard"
+            fitToWidth="true"
+            styleClass="scroll-pane"
+            stylesheets="@../css/style.css">
+
+  <VBox spacing="28" style="-fx-padding:36;-fx-background-color:transparent;">
+
+    <!-- Cabecera -->
+    <VBox spacing="4">
+      <Label text="Dashboard" styleClass="label-title" style="-fx-font-size:24px;"/>
+      <Label text="Resumen del concesionario KRYMXON" styleClass="label-muted"/>
+    </VBox>
+
+    <!-- Tarjetas de estadísticas -->
+    <HBox spacing="16">
+      <VBox styleClass="stat-card" spacing="6" HBox.hgrow="ALWAYS">
+        <Label text="🚗" style="-fx-font-size:24px;"/>
+        <Label fx:id="lblVehiculosDisp" text="—" styleClass="stat-value"/>
+        <Label text="VEHÍCULOS DISPONIBLES" styleClass="stat-label"/>
+      </VBox>
+      <VBox styleClass="stat-card" spacing="6" HBox.hgrow="ALWAYS">
+        <Label text="💶" style="-fx-font-size:24px;"/>
+        <Label fx:id="lblValorInventario" text="—" styleClass="stat-value" style="-fx-font-size:18px;"/>
+        <Label text="VALOR INVENTARIO" styleClass="stat-label"/>
+      </VBox>
+      <VBox styleClass="stat-card" spacing="6" HBox.hgrow="ALWAYS">
+        <Label text="👤" style="-fx-font-size:24px;"/>
+        <Label fx:id="lblTotalUsuarios" text="—" styleClass="stat-value" style="-fx-font-size:14px;"/>
+        <Label text="USUARIOS" styleClass="stat-label"/>
+      </VBox>
+      <VBox styleClass="stat-card" spacing="6" HBox.hgrow="ALWAYS">
+        <Label text="✉️" style="-fx-font-size:24px;"/>
+        <Label fx:id="lblConsultasPend" text="—" styleClass="stat-value" style="-fx-font-size:14px;"/>
+        <Label text="CONSULTAS" styleClass="stat-label"/>
+      </VBox>
+      <VBox styleClass="stat-card" spacing="6" HBox.hgrow="ALWAYS">
+        <Label text="💰" style="-fx-font-size:24px;"/>
+        <Label fx:id="lblVentasTotales" text="—" styleClass="stat-value"/>
+        <Label text="VENTAS TOTALES" styleClass="stat-label"/>
+      </VBox>
+    </HBox>
+
+    <Separator/>
+
+    <!-- Accesos rápidos -->
+    <VBox spacing="12">
+      <Label text="Accesos rápidos" styleClass="label-title" style="-fx-font-size:15px;"/>
+      <HBox spacing="12">
+        <Button text="➕ Nuevo vehículo"  onAction="#irVehiculos"  styleClass="btn-gold"/>
+        <Button text="👥 Ver usuarios"    onAction="#irUsuarios"   styleClass="btn-secondary"/>
+        <Button text="✉️ Consultas"       onAction="#irConsultas"  styleClass="btn-secondary"/>
+        <Button text="💰 Ventas"          onAction="#irVentas"     styleClass="btn-secondary"/>
+      </HBox>
+    </VBox>
+
+    <Separator/>
+
+    <!-- Estado en tiempo real -->
+    <VBox spacing="6">
+      <Label text="Estado en tiempo real" styleClass="label-title" style="-fx-font-size:14px;"/>
+      <Label fx:id="lblActualizacion" text="Cargando…" styleClass="label-muted" style="-fx-font-size:12px;"/>
+      <Label text="⟳ Se actualiza automáticamente cada 15 segundos"
+             styleClass="label-muted" style="-fx-font-size:11px;-fx-opacity:0.5;"/>
+    </VBox>
+
+  </VBox>
+</ScrollPane>

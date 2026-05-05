@@ -1,0 +1,8 @@
+{
+    "java.configuration.updateBuildConfiguration": "automatic",
+    "java.compile.nullAnalysis.mode": "disabled",
+    "java.autobuild.enabled": true,
+    "gradle.nestedProjects": false,
+    "java.project.sourcePaths": ["src/main/java"],
+    "java.project.outputPath": "build/classes/java/main"
+}

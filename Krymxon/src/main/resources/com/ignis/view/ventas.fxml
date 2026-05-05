@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ignis.controlador.ControladorVenta"
+      stylesheets="@../css/style.css" spacing="0">
+
+  <HBox styleClass="section-header" alignment="CENTER_LEFT" spacing="16">
+    <Label text="💰  Historial de Ventas" styleClass="section-title-label"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Label fx:id="lblTotal" styleClass="label-muted"/>
+  </HBox>
+
+  <HBox spacing="8" style="-fx-padding:14 24;-fx-background-color:rgba(255,255,255,0.88);-fx-border-color:#e0d0d0;-fx-border-width:0 0 1 0;">
+    <Region HBox.hgrow="ALWAYS"/>
+    <Button text="🔄 Refrescar" onAction="#refrescar" styleClass="btn-secondary"/>
+  </HBox>
+
+  <TableView fx:id="tablaVentas" VBox.vgrow="ALWAYS" style="-fx-padding:0 16 16 16;">
+    <columns>
+      <TableColumn fx:id="colId"        text="ID"         prefWidth="55"/>
+      <TableColumn fx:id="colVehiculo"  text="Vehículo"   prefWidth="220"/>
+      <TableColumn fx:id="colCliente"   text="Cliente"    prefWidth="190"/>
+      <TableColumn fx:id="colPrecio"    text="Precio"     prefWidth="130"/>
+      <TableColumn fx:id="colFormaPago" text="Forma pago" prefWidth="120"/>
+      <TableColumn fx:id="colFecha"     text="Fecha"      prefWidth="150"/>
+      <TableColumn fx:id="colEstado"    text="Estado"     prefWidth="110"/>
+    </columns>
+    <placeholder><Label text="No hay ventas registradas." styleClass="label-muted"/></placeholder>
+  </TableView>
+</VBox>

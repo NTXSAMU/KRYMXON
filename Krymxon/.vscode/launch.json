@@ -1,0 +1,13 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "java",
+            "name": "🔥KRYMXON",
+            "request": "launch",
+            "mainClass": "com.ignis.Main",
+            "projectName": "ignis-gestor",
+            "vmArgs": "--add-opens javafx.graphics/com.sun.javafx.application=ALL-UNNAMED --add-opens javafx.base/com.sun.javafx=ALL-UNNAMED --add-opens javafx.controls/com.sun.javafx.scene.control=ALL-UNNAMED --add-opens javafx.fxml/javafx.fxml=ALL-UNNAMED"
+        }
+    ]
+}

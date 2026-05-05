@@ -1,0 +1,5 @@
+2026-04-26 19:06:39.848 [JavaFX Application Thread] INFO  c.ignis.modelo.datos.ConfiguracionBD - Configuracion BD cargada: 127.0.0.1:3306/ignis_gestor
+2026-04-26 19:06:39.871 [JavaFX Application Thread] INFO  c.i.modelo.datos.GestorConexiones - Driver MySQL registrado correctamente
+2026-04-26 19:06:39.994 [JavaFX Application Thread] ERROR c.i.modelo.datos.GestorConexiones - Error al verificar la BD: Communications link failure
+
+The last packet sent successfully to the server was 0 milliseconds ago. The driver has not received any packets from the server.

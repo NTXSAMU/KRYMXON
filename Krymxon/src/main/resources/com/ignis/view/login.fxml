@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.image.*?>
+<VBox xmlns="http://javafx.com/javafx/21"
+      xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ignis.controlador.ControladorLogin"
+      styleClass="login-root"
+      stylesheets="@../css/style.css"
+      alignment="CENTER" spacing="0">
+
+  <!-- Logo -->
+  <VBox alignment="CENTER" spacing="8" style="-fx-padding:36 0 24 0;">
+    <ImageView fitWidth="220" fitHeight="110" preserveRatio="true">
+      <image><Image url="@../images/LOGO.png"/></image>
+    </ImageView>
+    <Label text="Panel de Administración" styleClass="login-logo-desc"/>
+  </VBox>
+
+  <!-- Card de login -->
+  <VBox styleClass="login-card" alignment="CENTER" spacing="18"
+        style="-fx-max-width:360px;-fx-pref-width:360px;-fx-padding:36 32 36 32;">
+
+    <Label text="Iniciar sesión" styleClass="login-title"/>
+
+    <VBox spacing="6" style="-fx-pref-width:296px;">
+      <Label text="Usuario" styleClass="login-field-label"/>
+      <TextField fx:id="txtUsername" promptText="Tu usuario" styleClass="login-field"/>
+    </VBox>
+
+    <VBox spacing="6" style="-fx-pref-width:296px;">
+      <Label text="Contraseña" styleClass="login-field-label"/>
+      <HBox spacing="6" alignment="CENTER_LEFT">
+        <PasswordField fx:id="txtContrasena" promptText="Tu contraseña" styleClass="login-field"
+                       HBox.hgrow="ALWAYS"/>
+        <TextField    fx:id="txtContrasenaVisible" promptText="Tu contraseña" styleClass="login-field"
+                       HBox.hgrow="ALWAYS" visible="false" managed="false"/>
+        <Button fx:id="btnTogglePass" text="👁" onAction="#toggleContrasena"
+                style="-fx-background-color:#f0f0f0;-fx-border-color:#dddddd;-fx-border-radius:4;
+                       -fx-text-fill:#888888;-fx-font-size:14px;-fx-cursor:hand;
+                       -fx-padding:8 10;-fx-min-width:36px;"
+                focusTraversable="false"/>
+      </HBox>
+    </VBox>
+
+    <Label fx:id="lblError" styleClass="login-error" wrapText="true"
+           style="-fx-max-width:296px;" visible="false" managed="false"/>
+
+    <Button fx:id="btnLogin" text="ENTRAR" onAction="#onLogin"
+            styleClass="btn-gold"
+            style="-fx-pref-width:296px;-fx-padding:12 0;-fx-font-size:14px;-fx-font-weight:bold;"/>
+
+    <Label text="Solo accesible para empleados y administradores"
+           styleClass="login-footer"/>
+  </VBox>
+
+</VBox>

@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ignis.controlador.ControladorPortalCliente"
+      stylesheets="@../css/style.css" spacing="0">
+
+  <!-- Cabecera -->
+  <HBox styleClass="section-header" alignment="CENTER_LEFT" spacing="16">
+    <Label text="🛍  Portal del Cliente" styleClass="section-title-label"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Label fx:id="lblInfo" styleClass="label-muted"/>
+  </HBox>
+
+  <!-- Barra de búsqueda y filtros -->
+  <HBox spacing="8" style="-fx-padding:12 24;-fx-background-color:rgba(255,255,255,0.88);-fx-border-color:#e0d0d0;-fx-border-width:0 0 1 0;"
+        alignment="CENTER_LEFT">
+    <Label text="Buscar vehículo:" style="-fx-text-fill:#888880;-fx-font-size:12px;"/>
+    <TextField fx:id="buscarField" promptText="Marca, modelo…" prefWidth="260" onKeyReleased="#buscar"/>
+    <Button text="🔍" onAction="#buscar" styleClass="btn-secondary"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Label text="Solo disponibles" style="-fx-text-fill:#888880;-fx-font-size:12px;"/>
+    <CheckBox fx:id="chkSoloDisponibles" selected="true" onAction="#buscar"
+              style="-fx-text-fill:#c8c4b8;"/>
+    <Button text="🔄 Refrescar" onAction="#refrescar" styleClass="btn-secondary"/>
+  </HBox>
+
+  <!-- Contenido principal: catálogo izquierda + detalle derecha -->
+  <HBox VBox.vgrow="ALWAYS" spacing="0">
+
+    <!-- Lista de vehículos disponibles -->
+    <VBox HBox.hgrow="ALWAYS" spacing="0">
+      <Label text="CATÁLOGO DE VEHÍCULOS"
+             style="-fx-text-fill:#555550;-fx-font-size:9px;-fx-letter-spacing:1px;-fx-padding:12 24 4 24;"/>
+      <TableView fx:id="tablaVehiculos" VBox.vgrow="ALWAYS" style="-fx-padding:0 8 8 16;">
+        <columns>
+          <TableColumn fx:id="colMarca"          text="Marca"          prefWidth="100"/>
+          <TableColumn fx:id="colModelo"         text="Modelo"         prefWidth="150"/>
+          <TableColumn fx:id="colAnio"           text="Año"            prefWidth="55"/>
+          <TableColumn fx:id="colColor"          text="Color"          prefWidth="90"/>
+          <TableColumn fx:id="colCombustible"    text="Combustible"    prefWidth="100"/>
+          <TableColumn fx:id="colPotencia"       text="CV"             prefWidth="55"/>
+          <TableColumn fx:id="colPrecio"         text="Precio"         prefWidth="130"/>
+          <TableColumn fx:id="colDisponibilidad" text="Estado"         prefWidth="100"/>
+        </columns>
+        <placeholder>
+          <Label text="No hay vehículos disponibles en este momento." styleClass="label-muted"/>
+        </placeholder>
+      </TableView>
+    </VBox>
+
+    <!-- Panel derecho: detalle + acciones del cliente -->
+    <VBox spacing="12"
+          style="-fx-padding:16;-fx-background-color:rgba(255,255,255,0.92);-fx-border-color:#e0d0d0;-fx-border-width:0 0 0 1;"
+          prefWidth="300" minWidth="300">
+
+      <Label text="VEHÍCULO SELECCIONADO"
+             style="-fx-text-fill:#CC0000;-fx-font-size:9px;-fx-letter-spacing:1px;-fx-font-weight:bold;"/>
+
+      <!-- Imagen -->
+      <StackPane style="-fx-background-color:#f0e8e8;-fx-border-color:#e0d0d0;-fx-border-radius:4;"
+                 prefHeight="170" prefWidth="268">
+        <javafx.scene.image.ImageView fx:id="imgVehiculo" fitWidth="268" fitHeight="170" preserveRatio="true"/>
+        <Label fx:id="lblSinImagen" text="Sin imagen disponible"
+               style="-fx-text-fill:#aaaaaa;-fx-font-size:11px;"/>
+      </StackPane>
+
+      <Label fx:id="lblNombre" text="—"
+             style="-fx-text-fill:#1a1a1a;-fx-font-size:15px;-fx-font-weight:bold;-fx-wrap-text:true;"
+             maxWidth="268" wrapText="true"/>
+      <Label fx:id="lblPrecio" text="—"
+             style="-fx-text-fill:#CC0000;-fx-font-size:20px;-fx-font-weight:bold;"/>
+
+      <GridPane hgap="8" vgap="5">
+        <Label text="Combustible:" style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="0"/>
+        <Label fx:id="lblComb"     style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="0"/>
+        <Label text="Potencia:"    style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="1"/>
+        <Label fx:id="lblCv"       style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="1"/>
+        <Label text="0-100 km/h:"  style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="2"/>
+        <Label fx:id="lblAcel"     style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="2"/>
+        <Label text="Kilómetros:"  style="-fx-text-fill:#888888;-fx-font-size:11px;" GridPane.columnIndex="0" GridPane.rowIndex="3"/>
+        <Label fx:id="lblKm"       style="-fx-text-fill:#1a1a1a;-fx-font-size:11px;" GridPane.columnIndex="1" GridPane.rowIndex="3"/>
+      </GridPane>
+
+      <Label fx:id="lblDescripcion" text="Selecciona un vehículo del catálogo."
+             style="-fx-text-fill:#555555;-fx-font-size:11px;-fx-wrap-text:true;"
+             maxWidth="268" wrapText="true"/>
+
+      <Separator style="-fx-background-color:#e0d0d0;"/>
+
+      <!-- Botones de acción del cliente -->
+      <Label text="ACCIONES"
+             style="-fx-text-fill:#CC0000;-fx-font-size:9px;-fx-letter-spacing:1px;-fx-font-weight:bold;"/>
+
+      <Button fx:id="btnComprar" text="💰  Solicitar compra de este vehículo"
+              onAction="#solicitarCompra" styleClass="btn-gold"
+              maxWidth="Infinity" disable="true"/>
+
+      <Button fx:id="btnConsultar" text="✉️  Enviar consulta sobre este vehículo"
+              onAction="#enviarConsulta" styleClass="btn-secondary"
+              maxWidth="Infinity" disable="true"/>
+
+      <Button text="📋  Consulta general al equipo"
+              onAction="#consultaGeneral" styleClass="btn-secondary"
+              maxWidth="Infinity"/>
+    </VBox>
+
+  </HBox>
+
+</VBox>

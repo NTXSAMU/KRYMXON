@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="com.ignis.controlador.ControladorUsuario"
+      stylesheets="@../css/style.css" spacing="0">
+
+  <HBox styleClass="section-header" alignment="CENTER_LEFT" spacing="16">
+    <Label text="👥  Gestión de Personal" styleClass="section-title-label"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <Label fx:id="lblTotal" styleClass="label-muted"/>
+  </HBox>
+
+  <HBox spacing="8" style="-fx-padding:12 24;-fx-background-color:rgba(255,255,255,0.88);-fx-border-color:#e0d0d0;-fx-border-width:0 0 1 0;">
+    <TextField fx:id="buscarField" promptText="Buscar nombre, email…" prefWidth="280"
+               onKeyReleased="#buscarUsuarios"/>
+    <Button text="🔍" onAction="#buscarUsuarios" styleClass="btn-secondary"/>
+    <Region HBox.hgrow="ALWAYS"/>
+    <!-- Solo visible para ADMIN (se ocultan en ControladorUsuario.initialize) -->
+    <Button fx:id="btnNuevo"     text="➕ Nuevo empleado"   onAction="#nuevoUsuario"     styleClass="btn-gold"/>
+    <Button text="✅ Activar"                               onAction="#verificarManual"  styleClass="btn-secondary"/>
+    <Button text="🔓 Desbloquear"                           onAction="#desbloquear"      styleClass="btn-secondary"/>
+    <Button text="🔄 Activar/Desact"                        onAction="#toggleActivo"     styleClass="btn-secondary"/>
+    <Button fx:id="btnCambiarRol" text="👑 Cambiar rol"     onAction="#cambiarRol"       styleClass="btn-secondary"/>
+    <Button fx:id="btnEliminar"   text="🗑 Eliminar"        onAction="#eliminarUsuario"  styleClass="btn-danger"/>
+    <Button text="🔄"                                       onAction="#refrescar"         styleClass="btn-secondary"/>
+  </HBox>
+
+  <TableView fx:id="tablaUsuarios" VBox.vgrow="ALWAYS" style="-fx-padding:0 16 8 16;">
+    <columns>
+      <TableColumn fx:id="colId"        text="ID"         prefWidth="50"/>
+      <TableColumn fx:id="colNombre"    text="Nombre"     prefWidth="190"/>
+      <TableColumn fx:id="colEmail"     text="Email"      prefWidth="200"/>
+      <TableColumn fx:id="colTelefono"  text="Teléfono"   prefWidth="120"/>
+      <TableColumn fx:id="colRol"       text="Rol"        prefWidth="120"/>
+      <TableColumn fx:id="colEstado"    text="Estado"     prefWidth="120"/>
+      <TableColumn fx:id="colFecha"     text="Alta"       prefWidth="140"/>
+    </columns>
+    <placeholder><Label text="No hay personal registrado." styleClass="label-muted"/></placeholder>
+  </TableView>
+  <Label fx:id="lblInfo" styleClass="label-muted" style="-fx-padding:4 24;-fx-font-size:11px;"/>
+</VBox>
